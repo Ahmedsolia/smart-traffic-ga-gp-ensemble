@@ -1,0 +1,28 @@
+<tlLogics>
+    <tlLogic id="C" type="static" programID="baseline" offset="0">
+        <phase duration="30" state="GGGrrrrrGGGrrrrr"/>
+        <phase duration="3" state="yyyrrrrryyyrrrrr"/>
+        <phase duration="10" state="rrrGrrrrrrrGrrrr"/>
+        <phase duration="3" state="rrryrrrrrrryrrrr"/>
+        <phase duration="30" state="rrrrGGGrrrrrGGGr"/>
+        <phase duration="3" state="rrrryyyrrrrryyyr"/>
+        <phase duration="10" state="rrrrrrrGrrrrrrrG"/>
+        <phase duration="3" state="rrrrrrryrrrrrrry"/>
+    </tlLogic>
+    <connection from="N2C" to="C2W" fromLane="0" toLane="0" tl="C" linkIndex="0"/>
+    <connection from="N2C" to="C2S" fromLane="0" toLane="0" tl="C" linkIndex="1"/>
+    <connection from="N2C" to="C2S" fromLane="1" toLane="1" tl="C" linkIndex="2"/>
+    <connection from="N2C" to="C2E" fromLane="2" toLane="1" tl="C" linkIndex="3"/>
+    <connection from="E2C" to="C2N" fromLane="0" toLane="0" tl="C" linkIndex="4"/>
+    <connection from="E2C" to="C2W" fromLane="0" toLane="0" tl="C" linkIndex="5"/>
+    <connection from="E2C" to="C2W" fromLane="1" toLane="1" tl="C" linkIndex="6"/>
+    <connection from="E2C" to="C2S" fromLane="2" toLane="1" tl="C" linkIndex="7"/>
+    <connection from="S2C" to="C2E" fromLane="0" toLane="0" tl="C" linkIndex="8"/>
+    <connection from="S2C" to="C2N" fromLane="0" toLane="0" tl="C" linkIndex="9"/>
+    <connection from="S2C" to="C2N" fromLane="1" toLane="1" tl="C" linkIndex="10"/>
+    <connection from="S2C" to="C2W" fromLane="2" toLane="1" tl="C" linkIndex="11"/>
+    <connection from="W2C" to="C2S" fromLane="0" toLane="0" tl="C" linkIndex="12"/>
+    <connection from="W2C" to="C2E" fromLane="0" toLane="0" tl="C" linkIndex="13"/>
+    <connection from="W2C" to="C2E" fromLane="1" toLane="1" tl="C" linkIndex="14"/>
+    <connection from="W2C" to="C2N" fromLane="2" toLane="1" tl="C" linkIndex="15"/>
+</tlLogics>

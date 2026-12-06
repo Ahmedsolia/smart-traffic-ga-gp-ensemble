@@ -1,0 +1,5 @@
+against,hybrid_better_hours,tied_hours,hybrid_worse_hours,hours,mean_difference_s,sign_test_p
+fixed-time,30,0,0,30,-15.626713391602427,1.862645149230957e-09
+ga-fixed-time,26,0,4,30,-3.7346229220589207,5.9476122260093696e-05
+gp-adaptive,10,18,2,30,-3.84785608443688,0.03857421875
+sumo-actuated,25,0,5,30,-1.2684091009642169,0.0003249142318964005

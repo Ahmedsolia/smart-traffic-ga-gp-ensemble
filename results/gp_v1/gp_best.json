@@ -1,0 +1,97 @@
+{
+  "program": "min(G, (max(Q, C) + min(-3.44, A)))",
+  "simplified": "min(G, (max(Q, C) + min(-3.44, A)))",
+  "size": 9,
+  "simplified_size": 9,
+  "tree": [
+    "min",
+    [
+      [
+        "G",
+        []
+      ],
+      [
+        "+",
+        [
+          [
+            "max",
+            [
+              [
+                "Q",
+                []
+              ],
+              [
+                "C",
+                []
+              ]
+            ]
+          ],
+          [
+            "min",
+            [
+              [
+                -3.44,
+                []
+              ],
+              [
+                "A",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "train_cost": 20.81820678984829,
+  "seed": 0,
+  "per_run_best": {
+    "0": "min(G, (max(Q, C) + min(-3.44, A)))",
+    "1": "Q",
+    "2": "Q"
+  },
+  "settings": {
+    "gp": {
+      "pop_size": 50,
+      "generations": 20,
+      "elite": 2,
+      "tournament": 3,
+      "cx_rate": 0.8,
+      "mut_subtree": 0.15,
+      "mut_const": 0.15,
+      "seed": 0
+    },
+    "min_green_s": 5,
+    "max_green_s": 60,
+    "max_red_s": 120,
+    "max_depth": 6,
+    "max_size": 40,
+    "parsimony_per_node": 0.03,
+    "abort_over": 300,
+    "abort_cost": 500.0,
+    "terminals": [
+      "Q",
+      "W",
+      "N",
+      "A",
+      "G",
+      "C",
+      "X"
+    ],
+    "functions": [
+      "+",
+      "-",
+      "*",
+      "/",
+      "max",
+      "min",
+      "if>0"
+    ],
+    "runs": 3,
+    "train_scenarios": [
+      "train_balanced",
+      "train_ns_heavy",
+      "train_rush"
+    ]
+  }
+}

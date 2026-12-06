@@ -1,0 +1,98 @@
+6 worker processes; TRAIN = ['train_balanced', 'train_ns_heavy', 'train_rush']
+fixed-time     FixedTime(greens=(30, 10, 30, 10), cycle=92s): training cost 37.48
+ga-fixed-time  FixedTime(greens=(12, 7, 11, 7), cycle=49s): training cost 22.99
+
+GP run 1/3 (seed 0)
+  gen  0  best   25.95 (traffic  25.86,  3 nodes)  mean   162.87  programs so far 40
+  gen  1  best   23.33 (traffic  23.24,  3 nodes)  mean   114.75  programs so far 67
+  gen  2  best   23.33 (traffic  23.24,  3 nodes)  mean    73.44  programs so far 98
+  gen  3  best   22.55 (traffic  22.22, 11 nodes)  mean   125.25  programs so far 126
+  gen  4  best   22.55 (traffic  22.22, 11 nodes)  mean    97.18  programs so far 154
+  gen  5  best   22.55 (traffic  22.22, 11 nodes)  mean   104.13  programs so far 177
+  gen  6  best   22.55 (traffic  22.22, 11 nodes)  mean   142.81  programs so far 202
+  gen  7  best   22.55 (traffic  22.22, 11 nodes)  mean    87.05  programs so far 227
+  gen  8  best   22.55 (traffic  22.22, 11 nodes)  mean    92.24  programs so far 254
+  gen  9  best   22.55 (traffic  22.22, 11 nodes)  mean   126.00  programs so far 279
+  gen 10  best   22.55 (traffic  22.22, 11 nodes)  mean    67.54  programs so far 300
+  gen 11  best   22.55 (traffic  22.22, 11 nodes)  mean    78.50  programs so far 319
+  gen 12  best   22.55 (traffic  22.22, 11 nodes)  mean   114.30  programs so far 349
+  gen 13  best   22.55 (traffic  22.22, 11 nodes)  mean   119.84  programs so far 369
+  gen 14  best   22.55 (traffic  22.22, 11 nodes)  mean    49.17  programs so far 392
+  gen 15  best   22.55 (traffic  22.22, 11 nodes)  mean    81.44  programs so far 420
+  gen 16  best   21.75 (traffic  21.60,  5 nodes)  mean   108.32  programs so far 443
+  gen 17  best   21.75 (traffic  21.60,  5 nodes)  mean    57.29  programs so far 465
+  gen 18  best   21.75 (traffic  21.60,  5 nodes)  mean    95.13  programs so far 491
+  gen 19  best   21.75 (traffic  21.60,  5 nodes)  mean    79.21  programs so far 514
+  -> traffic cost 21.60, 5 nodes | 514 distinct programs, 1542 simulations (241 stopped early), 501 s
+     (Q * (Q / C))
+  random programs, same budget -> traffic cost 20.82, 20 nodes
+
+GP run 2/3 (seed 1)
+  gen  0  best   23.33 (traffic  23.24,  3 nodes)  mean   157.97  programs so far 40
+  gen  1  best   23.33 (traffic  23.24,  3 nodes)  mean   122.73  programs so far 69
+  gen  2  best   22.68 (traffic  22.20, 16 nodes)  mean    60.08  programs so far 94
+  gen  3  best   22.44 (traffic  22.20,  8 nodes)  mean    71.53  programs so far 119
+  gen  4  best   22.44 (traffic  22.20,  8 nodes)  mean    92.40  programs so far 146
+  gen  5  best   22.44 (traffic  22.20,  8 nodes)  mean    69.73  programs so far 174
+  gen  6  best   22.06 (traffic  21.19, 29 nodes)  mean    79.98  programs so far 197
+  gen  7  best   21.64 (traffic  21.19, 15 nodes)  mean    56.30  programs so far 226
+  gen  8  best   21.49 (traffic  21.19, 10 nodes)  mean    50.27  programs so far 259
+  gen  9  best   21.43 (traffic  21.19,  8 nodes)  mean    40.60  programs so far 289
+  gen 10  best   21.43 (traffic  21.19,  8 nodes)  mean    36.00  programs so far 318
+  gen 11  best   21.43 (traffic  21.19,  8 nodes)  mean    31.75  programs so far 345
+  gen 12  best   21.40 (traffic  21.19,  7 nodes)  mean    33.81  programs so far 377
+  gen 13  best   21.40 (traffic  21.19,  7 nodes)  mean    23.93  programs so far 405
+  gen 14  best   21.40 (traffic  21.19,  7 nodes)  mean    60.20  programs so far 436
+  gen 15  best   21.40 (traffic  21.19,  7 nodes)  mean    73.93  programs so far 463
+  gen 16  best   21.40 (traffic  21.19,  7 nodes)  mean    52.24  programs so far 491
+  gen 17  best   21.40 (traffic  21.19,  7 nodes)  mean    32.12  programs so far 521
+  gen 18  best   21.40 (traffic  21.19,  7 nodes)  mean    40.57  programs so far 546
+  gen 19  best   21.40 (traffic  21.19,  7 nodes)  mean    37.75  programs so far 573
+  -> traffic cost 21.19, 7 nodes | 573 distinct programs, 1719 simulations (105 stopped early), 444 s
+     min((A - A), (-3.55 + Q))
+
+GP run 3/3 (seed 2)
+  gen  0  best   23.33 (traffic  23.24,  3 nodes)  mean   127.58  programs so far 40
+  gen  1  best   23.33 (traffic  23.24,  3 nodes)  mean    64.78  programs so far 71
+  gen  2  best   23.33 (traffic  23.24,  3 nodes)  mean   105.73  programs so far 100
+  gen  3  best   23.33 (traffic  23.24,  3 nodes)  mean    46.20  programs so far 132
+  gen  4  best   23.33 (traffic  23.24,  3 nodes)  mean    95.83  programs so far 162
+  gen  5  best   23.33 (traffic  23.24,  3 nodes)  mean    77.51  programs so far 193
+  gen  6  best   23.33 (traffic  23.24,  3 nodes)  mean    46.25  programs so far 221
+  gen  7  best   23.33 (traffic  23.24,  3 nodes)  mean    48.80  programs so far 244
+  gen  8  best   23.33 (traffic  23.24,  3 nodes)  mean    46.83  programs so far 270
+  gen  9  best   23.33 (traffic  23.24,  3 nodes)  mean    44.87  programs so far 298
+  gen 10  best   23.33 (traffic  23.24,  3 nodes)  mean    46.65  programs so far 321
+  gen 11  best   23.27 (traffic  23.24,  1 nodes)  mean    74.26  programs so far 350
+  gen 12  best   23.27 (traffic  23.24,  1 nodes)  mean    40.67  programs so far 371
+  gen 13  best   21.52 (traffic  21.19, 11 nodes)  mean    57.19  programs so far 393
+  gen 14  best   21.52 (traffic  21.19, 11 nodes)  mean    50.22  programs so far 417
+  gen 15  best   21.52 (traffic  21.19, 11 nodes)  mean    60.83  programs so far 443
+  gen 16  best   21.52 (traffic  21.19, 11 nodes)  mean    87.42  programs so far 463
+  gen 17  best   21.52 (traffic  21.19, 11 nodes)  mean    74.38  programs so far 480
+  gen 18  best   21.52 (traffic  21.19, 11 nodes)  mean    65.42  programs so far 502
+  gen 19  best   21.52 (traffic  21.19, 11 nodes)  mean    58.96  programs so far 529
+  -> traffic cost 21.19, 11 nodes | 529 distinct programs, 1587 simulations (120 stopped early), 407 s
+     min(max(-2.13, Q), (max(C, C) + (G - -3.51)))
+
+Chosen program (GP seed 1, 7 nodes, training cost 21.19):
+  raw:        min((A - A), (-3.55 + Q))
+  simplified: min(0, (-3.55 + Q))  (5 nodes)
+
+Average wait (s) on the held-out TEST scenarios
+controller  fixed-time  ga-fixed-time  gp-adaptive  sumo-actuated
+scenario                                                         
+low               21.6           13.3          6.0            9.9
+medium            23.6           14.0         11.3           13.2
+high              32.4           21.9         36.4           21.4
+ew_heavy          26.8           15.9         10.8           12.5
+shifting          25.7           16.7         10.1           11.9
+rush              35.0           18.3         26.2           17.7
+
+Mean TEST wait: {'fixed-time': 27.52, 'ga-fixed-time': 16.67, 'gp-adaptive': 16.8, 'sumo-actuated': 14.44}
+Mean TEST cost: {'fixed-time': 38.02, 'ga-fixed-time': 24.76, 'gp-adaptive': 24.96, 'sumo-actuated': 22.44}
+Mean TEST wait of each GP run's best program: {'gp-seed-0': 17.57, 'gp-seed-1': 16.8, 'gp-seed-2': 16.8}
+Simplified program vs original, largest difference in average wait: 0.000 s
+
+Total time 1900 s. Saved to D:\E-JUST\level 4\ML\Project\results
+exit code 0

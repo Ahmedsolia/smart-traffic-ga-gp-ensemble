@@ -1,0 +1,55 @@
+{
+  "deployed_forecaster": "stacking",
+  "threshold_vph": 2600,
+  "horizon_min": 5,
+  "features": [
+    "total_rate_1min",
+    "total_rate_2min",
+    "total_rate_5min",
+    "total_rate_10min",
+    "total_rate_15min",
+    "ns_rate_5min",
+    "ew_rate_5min",
+    "ns_rate_15min",
+    "ew_rate_15min",
+    "trend_5min",
+    "history_min"
+  ],
+  "params": {
+    "ridge": {
+      "ridge__alpha": 10
+    },
+    "knn": {
+      "kneighborsregressor__n_neighbors": 80
+    },
+    "tree": {
+      "max_depth": 6,
+      "min_samples_leaf": 100
+    }
+  },
+  "cv_mae": {
+    "ridge": 242.92008210346913,
+    "knn": 246.1950681818182,
+    "tree": 250.05608259614738,
+    "average": 242.5868757531185,
+    "stacking": 241.74702904123376,
+    "persistence": 254.56833333333333,
+    "random-forest": 243.84672398076512
+  },
+  "stacking_weights": {
+    "ridge": 0.5865294888832818,
+    "knn": 0.36257481258947466,
+    "tree": 0.06943098495766696
+  },
+  "stacking_intercept": -40.551726415619896,
+  "ga_share_of_hour": {
+    "low": 0.0,
+    "medium": 0.0,
+    "high": 0.9833333333333333,
+    "ew_heavy": 0.0,
+    "shifting": 0.0,
+    "rush": 0.3333333333333333
+  },
+  "fit_seconds": 5.387128300004406,
+  "simulations": 111
+}

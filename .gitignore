@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+# regenerated automatically from traffic/scenarios.py
+sumo/routes/
+results/ga_partial/
+results/gp_partial/
+results/**/gp_partial/
+# course handout, not part of the submission code
+Project ML.pdf

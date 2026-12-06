@@ -1,0 +1,9 @@
+# Python 3.12
+eclipse-sumo==1.28.0   # the SUMO simulator (netconvert, sumo, sumo-gui)
+traci==1.28.0
+sumolib==1.28.0
+libsumo==1.28.0        # optional: same API as traci, runs SUMO in-process (faster)
+numpy==1.26.4
+pandas==3.0.2
+matplotlib==3.11.2
+scikit-learn==1.8.0   # Part 4: prediction models

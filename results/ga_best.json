@@ -1,0 +1,63 @@
+{
+  "best_greens": [
+    12,
+    7,
+    11,
+    7
+  ],
+  "cycle_s": 49,
+  "train_cost": 22.985935640989993,
+  "baseline_greens": [
+    30,
+    10,
+    30,
+    10
+  ],
+  "baseline_train_cost": 37.47683051131107,
+  "per_run_best": {
+    "0": [
+      12,
+      7,
+      11,
+      7
+    ],
+    "1": [
+      17,
+      9,
+      14,
+      11
+    ],
+    "2": [
+      11,
+      7,
+      10,
+      6
+    ]
+  },
+  "settings": {
+    "ga": {
+      "pop_size": 24,
+      "generations": 20,
+      "elite": 2,
+      "tournament": 3,
+      "cx_rate": 0.8,
+      "blx_alpha": 0.3,
+      "mut_prob": 0.25,
+      "mut_sigma": 6.0,
+      "seed": 0
+    },
+    "green_range_s": [
+      5,
+      60
+    ],
+    "yellow_s": 3,
+    "queue_weight": 0.5,
+    "unfinished_weight": 1000.0,
+    "runs": 3,
+    "train_scenarios": [
+      "train_balanced",
+      "train_ns_heavy",
+      "train_rush"
+    ]
+  }
+}

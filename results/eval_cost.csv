@@ -1,0 +1,7 @@
+part,fitness_calls,distinct_candidates,simulations,cpu_minutes,wall_minutes
+GA (3 runs),1440.0,1143.0,3429,124.877573274997,21.626044641666763
+GA random-search check (3 runs),1143.0,1143.0,3429,227.74561213333314,39.54659404166681
+GP (3 runs),2400.0,1616.0,4848,131.70800467833953,22.527575886666696
+GP random-programs check (1 run),600.0,541.0,1623,50.18807265999858,8.511386218333307
+Ensemble: fit predictors,,,0,,0.0897854716667401
+Ensemble: threshold choice and TEST runs,,,111,,

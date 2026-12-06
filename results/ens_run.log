@@ -1,0 +1,73 @@
+﻿Prediction data: 6600 training minutes from 120 synthetic hours, 330 test minutes from 6 TEST hours; 11 features
+Tuning and fitting (5-fold cross-validation by whole hours):
+  ridge    best {'ridge__alpha': 10}  CV MAE 242.9 veh/h
+  knn      best {'kneighborsregressor__n_neighbors': 80}  CV MAE 246.2 veh/h
+  tree     best {'max_depth': 6, 'min_samples_leaf': 100}  CV MAE 250.1 veh/h
+  stacking weights ridge 0.59, knn 0.36, tree 0.07, intercept -41
+  average       CV MAE 242.6 veh/h
+  stacking      CV MAE 241.7 veh/h
+  random-forest CV MAE 243.8 veh/h
+  persistence   CV MAE 254.6 veh/h
+
+Prediction error on the TEST hours (veh/h)
+              predictor     kind   mae  rmse  mae_vs_true_rate  cv_mae
+            persistence baseline 205.8 285.7             160.5   254.6
+                  ridge   single 205.3 276.9             156.0   242.9
+                    knn   single 211.8 293.8             164.0   246.2
+                   tree   single 213.9 297.3             164.2   250.1
+                average ensemble 205.8 284.4             155.2   242.6
+               stacking ensemble 201.5 278.2             150.8   241.7
+          random-forest ensemble 216.6 292.1             170.3   243.8
+true-rate (noise floor)   oracle 111.6 141.7               0.0     NaN
+
+MAE per TEST scenario (veh/h)
+predictor  persistence  ridge    knn   tree  average  stacking  random-forest
+scenario                                                                     
+low              100.0  162.0  134.0  146.0    145.0     138.0          152.0
+medium           164.0  158.0  156.0  155.0    156.0     158.0          152.0
+high             224.0  242.0  263.0  249.0    243.0     232.0          285.0
+ew_heavy         161.0  152.0  138.0  168.0    144.0     142.0          148.0
+shifting         147.0  136.0  132.0  131.0    128.0     132.0          132.0
+rush             439.0  381.0  447.0  434.0    418.0     407.0          431.0
+
+Deployed forecaster (lower CV MAE of the two ensembles): stacking
+GP rule: min(0, (-3.55 + Q))   GA plan: (12, 7, 11, 7)
+
+Training cost by threshold: 1600: 22.83, 1800: 22.69, 2000: 22.73, 2200: 20.27, 2400: 18.89, 2600: 18.81, 2800: 19.64, 3000: 21.21, 3200: 21.19, 3400: 21.19
+GP alone 21.19, GA plan alone 22.99. Chosen threshold 2600 veh/h (training cost 18.81)
+
+Average wait (s) on the held-out TEST scenarios
+controller  fixed-time  ga-fixed-time  gp-adaptive  hybrid  sumo-actuated
+scenario                                                                 
+low               21.6           13.3          6.0     6.0            9.9
+medium            23.6           14.0         11.3    11.3           13.2
+high              32.4           21.9         36.4    22.1           21.4
+ew_heavy          26.8           15.9         10.8    10.8           12.5
+shifting          25.7           16.7         10.1    10.1           11.9
+rush              35.0           18.3         26.2    15.8           17.7
+Mean: {'fixed-time': 27.52, 'ga-fixed-time': 16.67, 'gp-adaptive': 16.8, 'hybrid': 12.68, 'sumo-actuated': 14.44}
+
+Forecast-switched controller driven by each forecaster: mean TEST wait (s)
+controller
+hybrid-knn              12.63
+hybrid-persistence      12.65
+hybrid                  12.68
+hybrid-average          12.68
+hybrid-ridge            12.68
+hybrid-random-forest    12.82
+hybrid-tree             12.85
+hybrid-oracle           13.10
+
+Mean over TEST scenarios, all metrics
+               avg_wait_s  avg_travel_time_s  avg_queue_veh  max_queue_veh  throughput_vph  unfinished   cost
+controller                                                                                                   
+fixed-time          27.52             111.61           4.18          21.00         2096.33         0.0  38.02
+ga-fixed-time       16.67             100.80           2.56          16.17         2097.67         0.0  24.76
+gp-adaptive         16.80             102.78           2.86          16.33         2095.33         0.0  24.96
+hybrid              12.68              96.92           2.07          14.17         2099.17         0.0  19.76
+sumo-actuated       14.44              97.98           2.27          16.00         2097.83         0.0  22.44
+Hybrid training cost: 18.81
+
+Share of the demand hour run on the GA plan: {'low': 0.0, 'medium': 0.0, 'high': 0.98, 'ew_heavy': 0.0, 'shifting': 0.0, 'rush': 0.33}
+
+Fitting the predictors took 5 s; 111 SUMO simulations in the pool. Total time 43 s. Saved to D:\E-JUST\level 4\ML\Project\results
